@@ -3719,9 +3719,9 @@ ai:
   lang: en
   notes: '[from launchigniter]'
 - name: RankInPublic
-  submitUrl: https://rankinpublic.com/
-  type: form
-  auto: manual
+  submitUrl: https://rankinpublic.xyz/agents
+  type: api
+  auto: api
   lang: en
   notes: '[from launchigniter]'
 - name: Betabound
